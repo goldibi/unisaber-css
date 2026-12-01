@@ -16,8 +16,8 @@ section.contact-page{padding:48px 0 80px!important}
 section.contact-page>.container{max-width:1100px!important}
 section.contact-page>.container>.row{align-items:flex-start!important;justify-content:space-between!important}
 @media(min-width:768px){section.contact-page .row>.col-md-8{flex:0 0 56%!important;max-width:56%!important}section.contact-page .row>.col-md-8~div{flex:0 0 38%!important;max-width:38%!important}}
-section.contact-page .row>.col-md-8~div{background:#fff!important;border:1px solid #B8860B!important;padding:32px 28px!important}
-section.contact-page .row>.col-md-8~div>div{background:transparent!important;padding:0!important;margin:0!important}
+section.contact-page .row>.col-md-8~div{align-self:flex-start!important;background:#fff!important;border:1px solid #B8860B!important;padding:0!important}
+section.contact-page .row>.col-md-8~div *{background-color:transparent!important;box-shadow:none!important}
 section.contact-page .row>.col-md-8~div h2,section.contact-page .row>.col-md-8~div h3,section.contact-page .row>.col-md-8~div h4:first-child{font-family:"Playfair Display",Georgia,serif!important;font-size:24px!important;font-weight:400!important;color:#0a0000!important;margin-bottom:20px!important}
 section.contact-page input{height:46px!important;padding:0 14px!important}
 section.contact-page textarea{height:140px!important;min-height:140px!important;padding:12px 14px!important}
