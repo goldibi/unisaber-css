@@ -26,4 +26,4 @@ section.contact-page form .btn.btn-primary{display:inline-block!important;width:
 section.contact-page form .btn.btn-primary:disabled{opacity:.35!important}
 section.contact-page form .btn.btn-primary:hover{background:#B8860B!important;border-color:#B8860B!important}
 body.template-contact h1.text-heading{font-family:"Playfair Display",Georgia,serif!important;font-size:32px!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:1.5px!important;color:#0a0000!important}
-@media(max-width:767px){section.contact-page{padding:28px 0 56px!important}section.contact-page .row>.col-md-8~div{margin-top:28px!important;padding:24px 20px!important}section.contact-page form .btn.btn-primary{display:block!important;width:100%!important}}
+@media(max-width:767px){section.contact-page{padding:28px 0 56px!important}section.contact-page .row>.col-md-8~div{margin-top:28px!important;padding:0!important}section.contact-page form .btn.btn-primary{display:block!important;width:100%!important}}
